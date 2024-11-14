@@ -1,5 +1,3 @@
-Welcome to the KrakenGhost wiki!
-
 # Entregas del Curso
 
 ## Entrega Semana 5
