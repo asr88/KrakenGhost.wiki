@@ -5,7 +5,7 @@ Detalles de la entrega de la semana 5.
 
 - **Fecha de entrega**: 10 de noviembre de 2024
 - **Descripción**: [Descripción de la tarea]
-- **Instrucciones**: [Instrucciones detalladas]
+- **Instrucciones**: [Ir a Instrucciones detalladas](#detalle-semana-5)
 
 FeedBack entrega semana 5
 
@@ -14,6 +14,6 @@ Detalles de la entrega de la semana 6.
 
 - **Fecha de entrega**: 17 de noviembre de 2024
 - **Descripción**: [Descripción de la tarea]
-- **Instrucciones**: [Instrucciones detalladas]
+- **Instrucciones**: [Ir a Instrucciones detalladas](#detalle-semana-6)
 
 FeedBack entrega semana 5
