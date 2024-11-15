@@ -18,4 +18,4 @@ Detalles de la entrega de la semana 6.
 - **Descripción**: [Descripción de la tarea]
 - **Instrucciones**: [Ir a Instrucciones detalladas](#detalle-semana-6)
 
-FeedBack entrega semana 5
+FeedBack entrega semana 6
