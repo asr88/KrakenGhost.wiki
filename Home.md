@@ -6,7 +6,7 @@
 Detalles de la entrega de la semana 5.
 
 - **Fecha de entrega**: 10 de noviembre de 2024
-- **Descripción**: [Descripción de la tarea]
+- **Descripción**: [Funcionalidades semana 5](funcionalidades5)
 - **Instrucciones**: [Ir a Instrucciones detalladas](detalle-semana-5)
 
 [FeedBack entrega semana 5](feedback5)
