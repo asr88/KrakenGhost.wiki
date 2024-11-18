@@ -16,6 +16,6 @@ Detalles de la entrega de la semana 6.
 
 - **Fecha de entrega**: 17 de noviembre de 2024
 - **Descripción**: [Funcionalidades semana 6](funcionalidades6)
-- **Instrucciones**: [Ir a Instrucciones detalladas](#detalle-semana-6)
+- **Instrucciones**: [Ir a Instrucciones detalladas 6](detalle-semana-6)
 
 FeedBack entrega semana 6
